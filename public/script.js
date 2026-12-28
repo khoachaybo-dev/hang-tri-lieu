@@ -9,9 +9,8 @@ const SITE_CONFIG = {
   hotlineRaw: "0782870178",
   zaloPhone: "0782870178",
 
-  // Dán link YouTube Embed của video xem thử 60s vào đây (ví dụ: "https://www.youtube.com/embed/VIDEO_ID?autoplay=1")
-  // Để trống "" sẽ hiện màn hình hướng dẫn nhúng video
-  demoVideoEmbedUrl: "",
+  // Link YouTube Embed của video xem thử 5 bài tập cổ vai gáy tại nhà
+  demoVideoEmbedUrl: "https://www.youtube.com/embed/6JTPxXewelA?autoplay=1&rel=0",
 
   // Dán URL Google Apps Script Web App để tự động lưu đơn về Google Sheets
   // Để trống "" sẽ hoạt động ở chế độ Demo (lưu tạm LocalStorage + hiện thông báo thành công)
@@ -140,43 +139,23 @@ function initCountdownTimer() {
   setInterval(tick, 1000);
 }
 
-/* 6. Modal xem video demo 60s */
+/* 6. Phát trực tiếp Video Demo YouTube Shorts 9:16 ngay trong khung điện thoại */
 function initVideoModal() {
-  const modal = document.getElementById("videoModal");
-  const container = document.getElementById("videoModalContent");
-  const openBtn = document.getElementById("openDemoVideo");
-  const closeBtn = modal?.querySelector(".modal__close");
+  const frame = document.getElementById("shortsDemoFrame");
+  if (!frame) return;
 
-  if (!modal || !container || !openBtn) return;
+  const playInline = () => {
+    if (frame.classList.contains("is-playing")) return;
+    frame.classList.add("is-playing");
+    frame.innerHTML = `<iframe src="${SITE_CONFIG.demoVideoEmbedUrl}" title="Video demo 5 bài tập giảm đau cổ vai gáy tại nhà — Hằng Trị Liệu" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+  };
 
-  const openModal = () => {
-    if (SITE_CONFIG.demoVideoEmbedUrl) {
-      container.innerHTML = `<iframe src="${SITE_CONFIG.demoVideoEmbedUrl}" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
-    } else {
-      container.innerHTML = `
-        <div class="video-placeholder">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#ffd18c" stroke-width="1.8">
-            <circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="#ffd18c"/>
-          </svg>
-          <h3 style="font-size:1.15rem;">Khu vực phát Video Xem Thử (60 giây)</h3>
-          <p style="font-size:0.9rem;max-width:460px;color:rgba(255,255,255,0.82);">
-            Khi quay xong video demo hướng dẫn 1 động tác giải cơ cổ vai gáy, bạn chỉ cần dán link YouTube Embed vào biến <code>demoVideoEmbedUrl</code> trong file <code>script.js</code> là khách bấm xem trực tiếp tại đây!
-          </p>
-        </div>
-      `;
+  frame.addEventListener("click", playInline);
+  frame.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      playInline();
     }
-    modal.classList.add("is-open");
-  };
-
-  const closeModal = () => {
-    modal.classList.remove("is-open");
-    container.innerHTML = "";
-  };
-
-  openBtn.addEventListener("click", openModal);
-  closeBtn?.addEventListener("click", closeModal);
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) closeModal();
   });
 }
 

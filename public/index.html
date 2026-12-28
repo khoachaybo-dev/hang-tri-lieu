@@ -54,25 +54,24 @@
       <div class="container hero__grid">
         <div>
           <div class="hero__badges">
-            <span class="hero__badge">100% Video HD Quay Cận Cảnh</span>
-            <span class="hero__badge hero__badge--promo">Ưu Đãi -30% + Tặng Bản Đồ PDF</span>
+            <span class="hero__badge">100% Video HD Cận Cảnh + PDF</span>
+            <span class="hero__badge hero__badge--promo">Chỉ 259K Trọn Đời • Thay Vì &gt;400K/Lần</span>
           </div>
 
           <h1 class="hero__title">
-            Tự Giải Cơ &amp; <span>Massage Trị Liệu Tại Nhà A–Z</span> — Nhẹ Bẫng Chỉ Sau 10 Phút
+            Gói Video Trị Đau <span>Cổ Vai Gáy Tại Nhà</span> — Chỉ 259K Dùng Trọn Đời
           </h1>
 
           <p class="hero__desc">
-            Giải pháp tự chăm sóc an toàn, tiết kiệm cho <strong>dân văn phòng đau cổ vai gáy</strong>,
-            <strong>người chơi thể thao phục hồi cơ</strong>, <strong>chồng chăm sóc mẹ bầu</strong>
-            và <strong>con cái xoa bóp cho cha mẹ lớn tuổi</strong> — không cần ra spa mỗi tuần.
+            Thay vì tốn <strong>hơn 400.000đ mỗi lần</strong> ra trung tâm trị liệu, dân văn phòng chỉ cần
+            <strong>259.000đ sở hữu trọn đời</strong> bộ video hướng dẫn A–Z để tự tập hoặc nhờ người thân hỗ trợ mỗi tối — cùng các gói chuyên biệt cho dân thể thao, mẹ bầu và người lớn tuổi.
           </p>
 
           <div class="hero__specialist">
-            <img src="assets/instructor-portrait.jpg" alt="Chuyên gia Hằng Trị Liệu hướng dẫn" />
+            <img src="assets/hang-avatar.jpg" alt="Chuyên gia Hằng Trị Liệu hướng dẫn" />
             <div>
               <div class="hero__specialist-name">Hằng Trị Liệu</div>
-              <div class="hero__specialist-role">8+ năm kinh nghiệm Trị liệu Cơ Xương Khớp &amp; Phục hồi tại Spa</div>
+              <div class="hero__specialist-role">Chuyên gia Trị liệu Cổ Vai Gáy &amp; Phục hồi cơ tại nhà</div>
             </div>
           </div>
 
@@ -124,8 +123,8 @@
             <div class="form-group">
               <label class="form-label" for="hero-course">Gói bạn đang quan tâm</label>
               <select class="form-control" id="hero-course" name="course">
+                <option value="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng (Dùng Trọn Đời) - 259.000đ">Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng (Trọn Đời) - 259.000đ</option>
                 <option value="Combo Trọn Bộ Gia Đình (4 Khóa + 4 PDF) - 990.000đ">Combo Trọn Bộ Gia Đình (4 Khóa + 4 PDF) - 990.000đ</option>
-                <option value="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng - 390.000đ">Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng - 390.000đ</option>
                 <option value="Gói 2: Phục Hồi & Xả Cơ Dân Thể Thao - 420.000đ">Gói 2: Phục Hồi &amp; Xả Cơ Dân Thể Thao - 420.000đ</option>
                 <option value="Gói 3: Chồng Học Chăm Mẹ Bầu Hết Đau Lưng - 390.000đ">Gói 3: Chồng Học Chăm Mẹ Bầu Hết Đau Lưng - 390.000đ</option>
                 <option value="Gói 4: Chăm Sóc Xương Khớp & Ngủ Ngon Cha Mẹ - 390.000đ">Gói 4: Chăm Sóc Xương Khớp &amp; Ngủ Ngon Cha Mẹ - 390.000đ</option>
@@ -149,45 +148,70 @@
     </section>
 
     <!-- ====================================================================
-         3. VIDEO XEM THỬ 60 GIÂY (Nâng cấp giúp tăng chuyển đổi mạnh)
+         3. VIDEO DEMO THỰC TẾ (YouTube Shorts 9:16 + So sánh 259K vs >400K/lần)
          ==================================================================== -->
-    <section class="demo-strip">
+    <section class="demo-strip" id="video-demo">
       <div class="container">
         <div class="demo-card">
-          <div class="demo-thumb" id="openDemoVideo" role="button" tabindex="0" aria-label="Mở video xem thử kỹ thuật">
-            <img src="assets/technique-demo.jpg" alt="Video xem thử kỹ thuật giải cơ cổ vai gáy tại nhà" />
-            <div class="demo-thumb__overlay">
-              <div class="play-btn">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
-                  <polygon points="8 5 19 12 8 19 8 5" />
-                </svg>
+          <div class="shorts-wrap">
+            <div class="shorts-phone-frame" id="shortsDemoFrame" role="button" tabindex="0" aria-label="Bấm phát video demo 5 bài tập giảm đau cổ vai gáy tại nhà">
+              <img src="assets/demo-shorts-poster.jpg" alt="Video demo 5 bài tập hỗ trợ giảm đau cổ vai gáy tại nhà — Hằng Trị Liệu" />
+              <div class="demo-thumb__overlay">
+                <div class="play-btn">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="8 5 19 12 8 19 8 5" />
+                  </svg>
+                </div>
               </div>
+              <span class="demo-thumb__tag">Bấm xem Demo • 5 bài tập tại nhà</span>
             </div>
-            <span class="demo-thumb__tag">01:45 • Xem thử bài mẫu giải cơ cổ vai gáy</span>
+            <a href="https://youtube.com/shorts/6JTPxXewelA" target="_blank" rel="noopener" class="shorts-yt-link">
+              Xem trực tiếp trên YouTube Shorts ↗
+            </a>
           </div>
 
           <div>
-            <span class="eyebrow">Trải nghiệm trước khi học</span>
-            <h2 class="section-title" style="font-size:1.6rem;">Nhìn 1 lần — Làm đúng lực ngay tại nhà</h2>
+            <span class="eyebrow">Video Demo Thực Tế • Giọng Hằng Hướng Dẫn</span>
+            <h2 class="section-title" style="font-size:1.65rem;">Chỉ 259.000đ dùng trọn đời — rẻ hơn 1 buổi đi trung tâm trị liệu</h2>
             <p class="section-subtitle">
-              Khác với những clip ngắn mơ hồ trên mạng, mỗi bài học đều được quay cận cảnh góc đặt ngón tay,
-              chiều vuốt cơ và có bài <strong>“Làm Theo Thời Gian Thực”</strong> để bạn bật lên và thực hành luôn.
+              Bấm xem thử ngay video mẫu <strong>5 bài tập hỗ trợ giảm đau cổ vai gáy tại nhà</strong> bên cạnh.
+              Quay cận cảnh từng thao tác tay, giải thích chậm rãi để dân văn phòng tự tập hoặc nhờ vợ/chồng, người thân làm giúp mỗi tối.
             </p>
+
+            <div class="compare-grid">
+              <div class="compare-box compare-box--old">
+                <div class="compare-box__label">Đi trung tâm trị liệu</div>
+                <div class="compare-box__price">&gt;400.000đ / 1 lần</div>
+                <div class="compare-box__note">Đi 5–10 buổi tốn 2–4 triệu, mất thời gian đặt lịch &amp; di chuyển sau giờ làm.</div>
+              </div>
+              <div class="compare-box compare-box--new">
+                <div class="compare-box__label">Gói Video Hằng Trị Liệu</div>
+                <div class="compare-box__price">259.000đ / Trọn đời</div>
+                <div class="compare-box__note">Thanh toán 1 lần duy nhất, xem mãi mãi trên điện thoại + tặng kèm PDF tra cứu.</div>
+              </div>
+            </div>
+
             <ul class="check-list">
               <li>
                 <span class="check-icon">✓</span>
-                <span>Hiển thị rõ <strong>thang lực (1–10)</strong> và số giây giữ điểm bó cơ ngay trên màn hình.</span>
+                <span><strong>Dễ làm theo 100%:</strong> Quay cận cảnh góc tay, nêu rõ số lần tập (10–15 lần) và lưu ý không ép mạnh vùng cổ.</span>
               </li>
               <li>
                 <span class="check-icon">✓</span>
-                <span>Tận dụng tay không hoặc dụng cụ rẻ tiền sẵn có (bóng tennis, khăn ấm, dầu xoa bóp).</span>
+                <span><strong>Hỗ trợ 2 người tại nhà:</strong> Có thể nhờ vợ/chồng hoặc người thân hỗ trợ kéo giãn sâu cực kỳ dễ chịu.</span>
               </li>
               <li>
                 <span class="check-icon">✓</span>
-                <span>Kèm <strong>PDF khổ dọc điện thoại</strong> quét mã QR mở thẳng đúng video cần xem.</span>
+                <span><strong>Kèm PDF 9:16 tra nhanh:</strong> Đau chỗ nào mở điện thoại làm theo đúng bài đó trong 10 phút.</span>
               </li>
             </ul>
-            <a href="#bang-gia" class="btn btn--teal">Xem các gói học &amp; Ưu đãi</a>
+
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="#dang-ky" class="btn btn--primary" data-select-course="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng (Dùng Trọn Đời) - 259.000đ">
+                Đăng ký ngay — Chỉ 259.000đ
+              </a>
+              <a href="#bang-gia" class="btn btn--outline">Xem tất cả gói học</a>
+            </div>
           </div>
         </div>
       </div>
@@ -363,8 +387,8 @@
             <div class="pdf-bonus-box">
               <strong>Tặng kèm PDF 9:16:</strong> Sơ đồ 7 điểm bó cơ thường gặp nhất ở dân văn phòng + checklist chỉnh tư thế ngồi không tái đau.
             </div>
-            <a href="#dang-ky" class="btn btn--primary" data-select-course="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng - 390.000đ">
-              Đăng ký gói Cổ Vai Gáy (390.000đ)
+            <a href="#dang-ky" class="btn btn--primary" data-select-course="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng (Dùng Trọn Đời) - 259.000đ">
+              Đăng ký gói Cổ Vai Gáy (Chỉ 259.000đ)
             </a>
           </div>
 
@@ -570,21 +594,21 @@
           <article class="price-card">
             <div class="price-card__top">
               <div class="price-card__kicker">Gói lẻ 01 • Bán chạy nhất</div>
-              <span class="price-card__ribbon">-30%</span>
+              <span class="price-card__ribbon">CHỈ 259K • TRỌN ĐỜI</span>
             </div>
             <h3 class="price-card__title">Giải Cứu Cổ Vai Gáy Văn Phòng</h3>
-            <p class="price-card__desc">Tự xả cơ tại bàn làm việc &amp; tại nhà trong 10 phút.</p>
+            <p class="price-card__desc">Tự tập hoặc nhờ người thân làm tại nhà — rẻ hơn 1 buổi đi trung tâm (&gt;400k/lần).</p>
             <div class="price-row">
-              <span class="price-now">390.000đ</span>
-              <span class="price-old">560.000đ</span>
+              <span class="price-now">259.000đ</span>
+              <span class="price-old">450.000đ</span>
             </div>
             <ul class="price-features">
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>15 Video HD quay cận cảnh + bài làm theo</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Tặng PDF bản đồ 7 điểm bó cơ 9:16</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Truy cập trọn đời trên điện thoại/máy tính</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span><strong>15 Video HD</strong> quay cận cảnh + bài làm theo 10 phút</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>Tặng PDF bản đồ 7 điểm bó cơ mở ngay trên điện thoại</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Sở hữu trọn đời</strong> — dùng cả nhà, không phát sinh phí</span></li>
             </ul>
-            <a href="#dang-ky" class="btn btn--outline btn--full" data-select-course="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng - 390.000đ">
-              Đăng ký gói này
+            <a href="#dang-ky" class="btn btn--primary btn--full" data-select-course="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng (Dùng Trọn Đời) - 259.000đ">
+              ĐĂNG KÝ NGAY (259.000đ)
             </a>
           </article>
 
@@ -878,10 +902,10 @@
         <div>
           <span class="eyebrow eyebrow--dark">Ưu đãi giới hạn trong tháng</span>
           <h2 class="section-title section-title--light">
-            Đăng ký hôm nay — Giảm ngay 30% &amp; Tặng trọn bộ PDF tra cứu
+            Chỉ 259.000đ dùng trọn đời — rẻ hơn 1 buổi đi trung tâm trị liệu (&gt;400K/lần)
           </h2>
           <p class="section-subtitle section-subtitle--light">
-            Chỉ tốn bằng chi phí 1–2 buổi đi spa nhưng bạn nắm trọn kỹ năng tự chăm sóc cho bản thân và cả gia đình suốt nhiều năm.
+            Đăng ký 1 lần duy nhất để sở hữu trọn đời bộ video cận cảnh A–Z và cẩm nang PDF chăm sóc cổ vai gáy cho bản thân và cả gia đình ngay tại nhà.
           </p>
 
           <div class="countdown-box" aria-label="Thời gian ưu đãi còn lại">
@@ -935,8 +959,8 @@
             <div class="form-group">
               <label class="form-label" for="bot-course">Chọn gói muốn giữ suất</label>
               <select class="form-control" id="bot-course" name="course">
+                <option value="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng (Dùng Trọn Đời) - 259.000đ">Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng (Trọn Đời) - 259.000đ</option>
                 <option value="Combo Trọn Bộ Gia Đình (4 Khóa + 4 PDF) - 990.000đ">Combo Trọn Bộ Gia Đình (4 Khóa + 4 PDF) - 990.000đ</option>
-                <option value="Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng - 390.000đ">Gói 1: Giải Cứu Cổ Vai Gáy Văn Phòng - 390.000đ</option>
                 <option value="Gói 2: Phục Hồi & Xả Cơ Dân Thể Thao - 420.000đ">Gói 2: Phục Hồi &amp; Xả Cơ Dân Thể Thao - 420.000đ</option>
                 <option value="Gói 3: Chồng Học Chăm Mẹ Bầu Hết Đau Lưng - 390.000đ">Gói 3: Chồng Học Chăm Mẹ Bầu Hết Đau Lưng - 390.000đ</option>
                 <option value="Gói 4: Chăm Sóc Xương Khớp & Ngủ Ngon Cha Mẹ - 390.000đ">Gói 4: Chăm Sóc Xương Khớp &amp; Ngủ Ngon Cha Mẹ - 390.000đ</option>
