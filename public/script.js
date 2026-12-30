@@ -159,7 +159,18 @@ function initVideoModal() {
   });
 }
 
-/* 7. Xử lý gửi 2 Form đăng ký (Validate SĐT VN + Gửi Google Sheets nếu đã cấu hình) */
+/* 7. Xử lý gửi 2 Form đăng ký (Validate SĐT VN + tự lưu UTM Ads + Gửi Google Sheets) */
+function getUtmParams() {
+  const qs = new URLSearchParams(window.location.search);
+  return {
+    utm_source: qs.get("utm_source") || "",
+    utm_medium: qs.get("utm_medium") || "",
+    utm_campaign: qs.get("utm_campaign") || "",
+    utm_id: qs.get("utm_id") || "",
+    fbclid: qs.get("fbclid") ? "yes" : "",
+  };
+}
+
 function initLeadForms() {
   const forms = document.querySelectorAll(".js-lead-form");
   const successModal = document.getElementById("successModal");
@@ -174,6 +185,8 @@ function initLeadForms() {
     if (e.target === successModal) closeSuccess();
   });
 
+  const utm = getUtmParams();
+
   forms.forEach((form) => {
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
@@ -185,6 +198,7 @@ function initLeadForms() {
         note: String(formData.get("note") || "").trim(),
         sourceForm: form.id,
         submittedAt: new Date().toLocaleString("vi-VN"),
+        ...utm,
       };
 
       // Validate số điện thoại Việt Nam cơ bản (9–11 chữ số)
